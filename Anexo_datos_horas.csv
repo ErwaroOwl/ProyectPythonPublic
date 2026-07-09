@@ -1,0 +1,11 @@
+ID_Empleado,NombreCompleto,Departamento,Fecha,Hora_Entrada,Hora_Salida
+101,Perez Ana,Diseño,20/08/2025,08:00,17:30
+102,Ruiz Carlos,Corte,20/08/2025,08:05,18:00
+103,Gomez Laura,Costura,20/08/2025,07:55,17:00
+104,Diaz Mario,Diseño,20/08/2025,08:00,19:00
+101,Perez Ana,Diseño,21/08/2025,07:58,17:00
+102,Ruiz Carlos,Corte,21/08/2025,08:00,18:30
+103,Gomez Laura,Costura,21/08/2025,08:10,17:05
+104,Diaz Mario,Diseño,21/08/2025,07:50,17:00
+105,Castro Sofia,Corte,22/08/2025,08:00,19:15
+106,Moreno David,Costura,22/08/2025,07:59,18:00
