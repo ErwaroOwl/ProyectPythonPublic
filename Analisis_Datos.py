@@ -3,7 +3,7 @@ import pandas as pd
 #cargar archivo
 df=pd.read_csv('Anexo_datos_horas.csv')
 
-
+df.shape
 
 #limpieza general
 df.columns = df.columns.str.strip()
